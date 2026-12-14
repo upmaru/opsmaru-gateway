@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Opsmaru.Gateway is a passive Elixir library for signed ExOS requests.
+  The embedding product supplies authentication, keys, connections and supervision.
+  ExOS owns authorization, execution, receipts and the journal.
+
+rules:
+  design:
+    - State trust boundaries, failure handling and compatibility assumptions.
+  specs:
+    - Include observable success and denial scenarios for each capability.
+  tasks:
+    - Number tasks with stable section.task identifiers.
+    - Separate fixture tests from live integration and release evidence.
